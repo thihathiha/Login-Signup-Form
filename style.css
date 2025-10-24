@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main{
+    width: 600px;
+    height: 350px;
+    box-shadow: 0px 8px 32px #00000040;
+
+    position: relative;
+    overflow: hidden;
+}
+
+main #bgbox{
+    width: 450px;
+    height: 350px;
+    background-color: purple;
+    border-radius: 100px;
+
+    position: absolute;
+    left: 50%;
+    z-index: -1;
+    transition: all 0.3s;
+}
+.bgboxani{
+    transform: translateX(-100%);
+}
+
+main #form{
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.formani{
+    flex-direction: row-reverse;
+}
+
+#form .sign-in{
+    width: 280px;
+    height: 300px;
+    /* border: 2px solid black; */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#form .sign-in div i{
+    font-size: 0.8rem;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    box-shadow: 0px 5px 10px #00000020;
+    border: 1px solid #00000020;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #000;
+}
+
+#form .sign-in span{
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+#form .sign-in input{
+    border: none;
+    outline: none;
+    width: 240px;
+    height: 30px;
+    background-color: #e4e4e4;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+.hide{
+    display: none;
+}
+
+#form .sign-in a{
+    color: #000;
+    text-decoration: none;
+}
+
+#form .sign-in button{
+    border: none;
+    outline: none;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    background-color: purple;
+    color: #fff;
+    padding: 10px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#form .sign-up{
+    width: 250px;
+    height: 200px;
+    /* border: 2px solid black; */
+    color: #fff;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+}
+
+#form .sign-up p{
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+#form .sign-up button{
+    border: none;
+    outline: none;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    background-color: transparent;
+    color: #fff;
+    padding: 9px 29px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
